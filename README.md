@@ -1,51 +1,41 @@
-# DECO GROUP - Version HTML/CSS/JavaScript
+# DECO GROUP
 
-Ce site a été converti de Next.js/React/TypeScript vers HTML, CSS et JavaScript pur.
+Site vitrine statique de DECO GROUP (upcycling, Dakar) : HTML, CSS et JavaScript, sans étape de build ni dépendance.
 
-## Structure des fichiers
+## Structure
 
 ```
-deco-group/
-├── index.html          # Page d'accueil
-├── a-propos.html       # Page À propos
-├── boutique.html       # Page Boutique
-├── processus.html      # Page Processus
-├── b2b.html           # Page B2B
-├── blog.html          # Page Blog
-├── contact.html       # Page Contact
-├── styles.css         # Tous les styles CSS
-├── scripts.js         # Tous les scripts JavaScript
-├── icons.js           # Définitions des icônes SVG
-├── common.html        # Header et Footer réutilisables (référence)
-└── favicon.ico        # Favicon
+index.html        Accueil
+a-propos.html     À propos (fondateur, histoire, valeurs)
+boutique.html     Catalogue filtrable par catégorie
+processus.html    Processus de transformation
+b2b.html          Offre B2B
+blog.html         Articles
+contact.html      Contact (formulaire, ?type=collecte|partenariat|devis)
+styles.css        Styles : tokens du design system dans :root, thème sombre via [data-theme="dark"]
+products.js       Catalogue des produits (tableau products)
+script.js         Interactions communes (menu, thème, cartes produits, fiche produit, formulaires)
+PRODUCTS.md       Fiches produits de référence
+images/brand      Logo et photos de la marque
+images/partners   Logos des partenaires
+images/products   Photos produits en WebP, grande taille et version -600
+favicon.ico, robots.txt
 ```
 
-## Utilisation
+`products.js` doit être chargé avant `script.js` sur les pages qui affichent des produits (accueil et boutique).
 
-Ouvrez simplement `index.html` dans votre navigateur pour voir le site. Toutes les pages sont statiques et peuvent être hébergées sur n'importe quel serveur web.
+## Développement
 
-## Fonctionnalités
+Ouvrir `index.html` dans un navigateur, ou servir le dossier avec n'importe quel serveur statique.
 
-- ✅ Carousel Hero avec 3 slides
-- ✅ Navigation responsive avec menu mobile
-- ✅ Compteurs animés (statistiques)
-- ✅ Filtrage des produits par catégorie
-- ✅ Carousel de témoignages
-- ✅ Formulaires de contact interactifs
-- ✅ Design responsive (mobile, tablette, desktop)
-- ✅ Animations au scroll
-- ✅ Smooth scrolling
+En-tête, menu mobile et pied de page sont recopiés à l'identique dans chaque page : une modification doit être reportée sur les sept fichiers HTML.
 
-## Navigateurs supportés
+## Ajouter un produit
 
-- Chrome/Edge (dernières versions)
-- Firefox (dernières versions)
-- Safari (dernières versions)
+1. Déposer la photo dans `images/products/` en deux tailles : `<code>.webp` (jusqu’à 1200 px de large) et `<code>-600.webp` (600 px max).
+2. Ajouter une entrée au tableau de `products.js` (id, nom, catégorie `mode`, `mobilier` ou `decor`, prix en FCFA, image, matières, tailles, couleurs, étiquette).
 
 ## Notes
 
-- Les images utilisent des URLs Unsplash pour la démo. Remplacez-les par vos propres images en production.
-- Les formulaires simulent l'envoi. Intégrez un backend pour les fonctionnalités réelles.
-- Les liens vers les réseaux sociaux sont des placeholders.
-
-
+- Les formulaires (contact, newsletter) simulent l'envoi : aucun backend n'est branché.
+- Les commandes passent par WhatsApp.
