@@ -4,6 +4,7 @@ const products = [
   {
     id: '1',
     name: 'Ceinture en pneu recyclé',
+    description: 'Ceinture taillée dans la bande de roulement d\'un pneu : on garde les sculptures du pneu sur toute la longueur. Boucle ardillon en métal et passant en cuir.',
     category: 'mode',
     price: 25000,
     image: 'images/products/1A.webp',
@@ -15,6 +16,7 @@ const products = [
   {
     id: '2',
     name: 'Éventail en tissu recyclé',
+    description: 'Éventail rond en tissu kente jaune, rouge et vert, plissé en soleil sur un manche en bois sculpté. Il se replie à plat pour se glisser dans un sac.',
     category: 'mode',
     price: 10000,
     image: 'images/products/2A.webp',
@@ -26,6 +28,7 @@ const products = [
   {
     id: '4',
     name: 'Chapeau en jean recyclé',
+    description: 'Bob en jean recyclé au bord effiloché, surmonté d\'une calotte en toile noire. Un chapeau léger qui protège du soleil avec un style brut.',
     category: 'mode',
     price: 30000,
     image: 'images/products/4A.webp',
@@ -37,6 +40,7 @@ const products = [
   {
     id: '5',
     name: 'Chapeau en jean recyclé XL',
+    description: 'Bob en patchwork de jeans de plusieurs nuances, avec pièces cousues et bord effiloché. Grande taille, disponible jusqu\'au XL.',
     category: 'mode',
     price: 40000,
     image: 'images/products/5A.webp',
@@ -48,6 +52,7 @@ const products = [
   {
     id: '15',
     name: 'Boucles d\'oreilles en wax et cauris',
+    description: 'Boucles d\'oreilles en demi-lune couvertes de wax jaune et bleu, avec un cauris en attache. Légères et pleines de couleur.',
     category: 'mode',
     price: 22000,
     image: 'images/products/15A.webp',
@@ -59,6 +64,7 @@ const products = [
   {
     id: '16',
     name: 'Parure plastron en wax vert',
+    description: 'Parure plastron en wax vert aux bords festonnés, nouée à la nuque, vendue avec ses boucles d\'oreilles assorties.',
     category: 'mode',
     price: 18000,
     image: 'images/products/16A.webp',
@@ -70,6 +76,7 @@ const products = [
   {
     id: '17',
     name: 'Parure plastron en wax orange',
+    description: 'Parure plastron en wax orange à motifs de palmiers et de personnages, aux bords festonnés, avec ses boucles d\'oreilles assorties.',
     category: 'mode',
     price: 28000,
     image: 'images/products/17A.webp',
@@ -81,6 +88,7 @@ const products = [
   {
     id: '19',
     name: 'Collier multirang en wax',
+    description: 'Collier multirang fait de cordons roulés dans des chutes de wax, avec une rangée d\'anneaux de tissu sur le devant. Il se ferme sur la nuque.',
     category: 'mode',
     price: 15000,
     image: 'images/products/19A.webp',
@@ -92,6 +100,7 @@ const products = [
   {
     id: '30',
     name: 'Pantalon cargo imprimé',
+    description: 'Pantalon cargo gris à imprimé bogolan, avec poches latérales et taille à cordon.',
     category: 'mode',
     price: 35000,
     image: 'images/products/30A.webp',
@@ -103,6 +112,7 @@ const products = [
   {
     id: '32',
     name: 'Trousse enroulable en jean',
+    description: 'Trousse en jean recyclé qui s\'enroule sur elle-même. Elle s\'ouvre sur des poches en tissu de couleur, dont une à fermeture éclair.',
     category: 'mode',
     price: 45000,
     image: 'images/products/32A.webp',
@@ -114,6 +124,7 @@ const products = [
   {
     id: '41',
     name: 'Sac à dos et sac banane en wax et bogolan',
+    description: 'Sac à dos et sac banane assortis, en patchwork de wax et de bogolan rouge, jaune, noir et blanc, avec un fond noir.',
     category: 'mode',
     price: 20000,
     image: 'images/products/41A.webp',
@@ -125,6 +136,7 @@ const products = [
   {
     id: '42',
     name: 'Sac à dos et sac banane en kente',
+    description: 'Sac à dos et sac banane assortis, en tissu kente orange, vert et bleu, avec un fond noir.',
     category: 'mode',
     price: 55000,
     image: 'images/products/42A.webp',
@@ -136,6 +148,7 @@ const products = [
   {
     id: '43',
     name: 'Tote bag en jute motif Afrique',
+    description: 'Tote bag en toile de jute avec une carte de l\'Afrique en tissu imprimé, un liseré en wax et des anses en corde.',
     category: 'mode',
     price: 50000,
     image: 'images/products/43A.webp',
@@ -147,6 +160,7 @@ const products = [
   {
     id: '44',
     name: 'Tote bag en jute et patchwork wax',
+    description: 'Grand sac cabas en toile de jute fermé par un zip, avec une bande de patchwork en wax multicolore sur le devant.',
     category: 'mode',
     price: 8000,
     image: 'images/products/44A.webp',
@@ -158,6 +172,7 @@ const products = [
   {
     id: '45',
     name: 'Éventail et sac rond en wax',
+    description: 'Ensemble éventail plissé et petit sac rond en wax rouge, jaune, noir et blanc, à porter en bandoulière.',
     category: 'mode',
     price: 20000,
     image: 'images/products/45A.webp',
@@ -169,6 +184,7 @@ const products = [
   {
     id: '50',
     name: 'Sandales en wax',
+    description: 'Sandales plates aux brides croisées en wax noir, jaune et rouge.',
     category: 'mode',
     price: 12000,
     image: 'images/products/50A.webp',
@@ -180,6 +196,7 @@ const products = [
   {
     id: '51',
     name: 'Sandales en bogolan noir et blanc',
+    description: 'Sandales plates à bride en tissu bogolan noir et blanc, avec la semelle assortie.',
     category: 'mode',
     price: 5000,
     image: 'images/products/51A.webp',
@@ -191,6 +208,7 @@ const products = [
   {
     id: '52',
     name: 'Tongs en kente',
+    description: 'Tongs habillées de kente jaune, vert, bleu et orange, de la semelle jusqu\'à la bride.',
     category: 'mode',
     price: 65000,
     image: 'images/products/52A.webp',
@@ -202,6 +220,7 @@ const products = [
   {
     id: '53',
     name: 'Sandales en cuir et wax',
+    description: 'Sandales à bride en wax jaune et bleu sur une semelle noire, avec une incrustation de wax sous le talon.',
     category: 'mode',
     price: 18000,
     image: 'images/products/53A.webp',
@@ -213,6 +232,7 @@ const products = [
   {
     id: '54',
     name: 'Sandales en wax à nœud',
+    description: 'Sandales à semelle marron avec une large bride en wax jaune et bleu nouée en gros nœud.',
     category: 'mode',
     price: 7000,
     image: 'images/products/54A.webp',
@@ -224,6 +244,7 @@ const products = [
   {
     id: '55',
     name: 'Blouson bomber en patchwork wax',
+    description: 'Blouson bomber en patchwork de wax multicolores, avec col, poignets et bas en bord-côte noir.',
     category: 'mode',
     price: 25000,
     image: 'images/products/55A.webp',
@@ -235,6 +256,7 @@ const products = [
   {
     id: '56',
     name: 'Sweat à capuche imprimé',
+    description: 'Sweat à capuche zippé à imprimé géométrique violet, jaune et blanc sur fond noir, avec poignets et bas en bord-côte.',
     category: 'mode',
     price: 28000,
     image: 'images/products/56A.webp',
@@ -246,6 +268,7 @@ const products = [
   {
     id: '63',
     name: 'Veste en patchwork de jean',
+    description: 'Veste courte zippée en patchwork de jeans de différentes nuances, aux bords effilochés.',
     category: 'mode',
     price: 15000,
     image: 'images/products/63A.webp',
@@ -257,6 +280,7 @@ const products = [
   {
     id: '64',
     name: 'Sac banane en wax',
+    description: 'Sac banane en wax à grandes fleurs rouges et orange, avec sangle noire réglable et poche zippée sur le devant.',
     category: 'mode',
     price: 22000,
     image: 'images/products/64A.webp',
@@ -268,6 +292,7 @@ const products = [
   {
     id: '68',
     name: 'Pull en patchwork de jean',
+    description: 'Pull en patchwork de jeans avec pièces cousues, accrocs et coutures apparentes.',
     category: 'mode',
     price: 75000,
     image: 'images/products/68A.webp',
@@ -279,6 +304,7 @@ const products = [
   {
     id: '71',
     name: 'Tote bag en jean',
+    description: 'Tote bag en jean recyclé avec une poche arrière de jean cousue sur le devant.',
     category: 'mode',
     price: 30000,
     image: 'images/products/71A.webp',
@@ -292,6 +318,7 @@ const products = [
   {
     id: '3',
     name: 'Chaise en pneu recyclé',
+    description: 'Chaise basse dont l\'assise est un pneu posé sur quatre pieds en bois brut. Le dossier est une bande de pneu tendue entre les montants, et le siège est garni de tissu.',
     category: 'mobilier',
     price: 85000,
     image: 'images/products/3B.webp',
@@ -302,6 +329,7 @@ const products = [
   {
     id: '6',
     name: 'Chaise en capsules recyclées',
+    description: 'Chaise à haut dossier en fer forgé, entièrement garnie de capsules vertes alignées en rangées. Une pièce graphique qui attire l\'œil.',
     category: 'mobilier',
     price: 65000,
     image: 'images/products/6B.webp',
@@ -312,6 +340,7 @@ const products = [
   {
     id: '8',
     name: 'Table en capsules recyclées',
+    description: 'Table carrée à piètement fin en fer noir, avec un plateau couvert de capsules argentées serrées les unes contre les autres.',
     category: 'mobilier',
     price: 80000,
     image: 'images/products/8B.webp',
@@ -322,6 +351,7 @@ const products = [
   {
     id: '9',
     name: 'Fauteuil en capsules recyclées',
+    description: 'Fauteuil en fer forgé aux accoudoirs arrondis, couvert de capsules multicolores de l\'assise jusqu\'au haut du dossier.',
     category: 'mobilier',
     price: 60000,
     image: 'images/products/9B.webp',
@@ -332,6 +362,7 @@ const products = [
   {
     id: '11',
     name: 'Salon d\'angle en palettes avec table basse',
+    description: 'Salon d\'angle en palettes de bois avec coussins d\'assise noirs et coussins de dossier, accompagné d\'une table basse en palettes.',
     category: 'mobilier',
     price: 75000,
     image: 'images/products/11B.webp',
@@ -342,6 +373,7 @@ const products = [
   {
     id: '12',
     name: 'Canapé d\'angle en palettes',
+    description: 'Canapé d\'angle avec méridienne, posé sur des palettes en bois clair et garni de coussins épais noirs.',
     category: 'mobilier',
     price: 90000,
     image: 'images/products/12B.webp',
@@ -352,6 +384,7 @@ const products = [
   {
     id: '13',
     name: 'Salon d\'angle en palettes brutes avec table basse',
+    description: 'Grand salon d\'angle en palettes brutes, poncées et laissées au naturel, avec sa table basse assortie. Prêt à recevoir vos coussins.',
     category: 'mobilier',
     price: 95000,
     image: 'images/products/13B.webp',
@@ -362,6 +395,7 @@ const products = [
   {
     id: '20',
     name: 'Salon en fûts recyclés pied-de-poule',
+    description: 'Salon en fûts métalliques laqués noir : deux fauteuils, un canapé et une table basse, avec des assises en tissu pied-de-poule noir et blanc.',
     category: 'mobilier',
     price: 45000,
     image: 'images/products/20B.webp',
@@ -372,6 +406,7 @@ const products = [
   {
     id: '21',
     name: 'Salon en fûts recyclés rouge',
+    description: 'Salon en fûts métalliques laqués rouge : deux fauteuils, un canapé et une table basse, avec des coussins en tissu pied-de-poule.',
     category: 'mobilier',
     price: 110000,
     image: 'images/products/21B.webp',
@@ -382,6 +417,7 @@ const products = [
   {
     id: '22',
     name: 'Fauteuils en fûts recyclés bleus',
+    description: 'Fauteuils taillés dans des fûts laqués bleu turquoise, avec des coussins à rayures multicolores. Le lot comprend trois modèles de tailles différentes.',
     category: 'mobilier',
     price: 55000,
     image: 'images/products/22B.webp',
@@ -392,6 +428,7 @@ const products = [
   {
     id: '23',
     name: 'Table et deux chaises en bois',
+    description: 'Ensemble table et deux chaises en bois : structure peinte en blanc, plateau et assises en bois foncé.',
     category: 'mobilier',
     price: 50000,
     image: 'images/products/23B.webp',
@@ -402,6 +439,7 @@ const products = [
   {
     id: '24',
     name: 'Salon en palettes blanches avec table basse',
+    description: 'Banquette en palettes peintes en blanc, avec sa petite table basse en palette assortie.',
     category: 'mobilier',
     price: 70000,
     image: 'images/products/24B.webp',
@@ -412,6 +450,7 @@ const products = [
   {
     id: '25',
     name: 'Lit en palettes blanches',
+    description: 'Lit deux places fait de palettes peintes en blanc, avec une tête de lit en lattes.',
     category: 'mobilier',
     price: 130000,
     image: 'images/products/25B.webp',
@@ -422,6 +461,7 @@ const products = [
   {
     id: '26',
     name: 'Armoires blanches (lot de deux)',
+    description: 'Deux armoires blanches ouvertes, chacune avec une penderie, des étagères et deux tiroirs.',
     category: 'mobilier',
     price: 120000,
     image: 'images/products/26B.webp',
@@ -432,6 +472,7 @@ const products = [
   {
     id: '33',
     name: 'Salon en pneus habillés de tissu',
+    description: 'Salon en pneus habillés de tissu bleu nuit et blanc à motifs : deux fauteuils, trois poufs et une table basse à plateau en verre.',
     category: 'mobilier',
     price: 180000,
     image: 'images/products/33B.webp',
@@ -442,6 +483,7 @@ const products = [
   {
     id: '34',
     name: 'Pouf capitonné en pneu',
+    description: 'Pouf rond fait d\'un pneu habillé de tissu marron, avec un dessus capitonné à motifs rouges, gris et blancs.',
     category: 'mobilier',
     price: 100000,
     image: 'images/products/34B.webp',
@@ -452,6 +494,7 @@ const products = [
   {
     id: '35',
     name: 'Fauteuil capitonné violet',
+    description: 'Fauteuil rond en pneus, entièrement habillé de tissu violet et monté sur petits pieds chromés.',
     category: 'mobilier',
     price: 200000,
     image: 'images/products/35B.webp',
@@ -462,6 +505,7 @@ const products = [
   {
     id: '36',
     name: 'Deux fauteuils en pneus dorés et table basse',
+    description: 'Deux petits fauteuils en pneus peints en doré, avec assise et dossier en wax rouge, et une table basse en pneu assortie.',
     category: 'mobilier',
     price: 140000,
     image: 'images/products/36B.webp',
@@ -472,6 +516,7 @@ const products = [
   {
     id: '37',
     name: 'Fauteuil en pneu rouge',
+    description: 'Fauteuil fait de pneus : la base est peinte en rouge et le dossier est formé de pneus noirs cintrés.',
     category: 'mobilier',
     price: 220000,
     image: 'images/products/37B.webp',
@@ -482,6 +527,7 @@ const products = [
   {
     id: '38',
     name: 'Chaise sculptée en bois massif',
+    description: 'Chaise sculptée dans du bois massif, au dessin organique, avec une assise en deux parties et des pieds effilés.',
     category: 'mobilier',
     price: 35000,
     image: 'images/products/38B.webp',
@@ -492,6 +538,7 @@ const products = [
   {
     id: '39',
     name: 'Dressing en bois avec éclairage LED',
+    description: 'Dressing en bois de palette avec penderie centrale, étagères de chaque côté et éclairage LED intégré.',
     category: 'mobilier',
     price: 160000,
     image: 'images/products/39B.webp',
@@ -502,6 +549,7 @@ const products = [
   {
     id: '40',
     name: 'Banc en bois massif et rondins',
+    description: 'Banc taillé dans du bois massif, avec des accoudoirs en tranches de tronc et un dossier fait de rondelles de bois.',
     category: 'mobilier',
     price: 60000,
     image: 'images/products/40B.webp',
@@ -512,6 +560,7 @@ const products = [
   {
     id: '46',
     name: 'Armoire-bureau en bois sur roulettes',
+    description: 'Meuble en bois sur roulettes qui réunit une penderie, des casiers, des tiroirs et un plan de bureau sur tréteau.',
     category: 'mobilier',
     price: 40000,
     image: 'images/products/46B.webp',
@@ -522,6 +571,7 @@ const products = [
   {
     id: '73',
     name: 'Salon de jardin en métal (deux chaises et guéridon)',
+    description: 'Salon de jardin en métal : deux chaises au dossier en croisillons et un guéridon assorti.',
     category: 'mobilier',
     price: 95000,
     image: 'images/products/73B.webp',
@@ -532,6 +582,7 @@ const products = [
   {
     id: '74',
     name: 'Fauteuils design en anneaux métalliques',
+    description: 'Fauteuils pivotants faits d\'anneaux métalliques emboîtés en coque, laqués noir ou blanc.',
     category: 'mobilier',
     price: 70000,
     image: 'images/products/74B.webp',
@@ -544,6 +595,7 @@ const products = [
   {
     id: '7',
     name: 'Corbeille en capsules sur pied en fer',
+    description: 'Corbeille cylindrique montée en capsules rouges, posée sur un trépied en fer aux pieds recourbés. Elle sert de panier, de cache-pot ou de pied de lampe.',
     category: 'decor',
     price: 30000,
     image: 'images/products/7C.webp',
@@ -554,6 +606,7 @@ const products = [
   {
     id: '10',
     name: 'Moto en canettes recyclées',
+    description: 'Moto de type chopper montée à partir de canettes découpées, avec réservoir vert et blanc et roues à rayons en fil de fer. Une pièce de décoration à poser.',
     category: 'decor',
     price: 30000,
     image: 'images/products/10C.webp',
@@ -564,6 +617,7 @@ const products = [
   {
     id: '14',
     name: 'Pots à crayons en capsules',
+    description: 'Deux pots à crayons faits de capsules dorées assemblées en cylindre. Idéals pour ranger pinceaux, stylos ou outils de bureau.',
     category: 'decor',
     price: 45000,
     image: 'images/products/14C.webp',
@@ -574,6 +628,7 @@ const products = [
   {
     id: '18',
     name: 'Cadre portrait en briques de jus recyclées',
+    description: 'Cadre photo carré habillé de briques de jus recyclées dont on garde les couleurs et les logos. Il est présenté avec un portrait dessiné à la main.',
     category: 'decor',
     price: 55000,
     image: 'images/products/18C.webp',
@@ -584,6 +639,7 @@ const products = [
   {
     id: '27',
     name: 'Sculpture de personnage en métal',
+    description: 'Personnage en ferraille au tablier peint, avec une casserole en guise de chapeau et un pignon de vélo comme socle.',
     category: 'decor',
     price: 60000,
     image: 'images/products/27C.webp',
@@ -594,6 +650,7 @@ const products = [
   {
     id: '28',
     name: 'Sculpture de femme portant un panier',
+    description: 'Femme en métal aux tresses en fil de fer, portant un panier à la main, posée sur un socle fait d\'une pièce mécanique.',
     category: 'decor',
     price: 25000,
     image: 'images/products/28C.webp',
@@ -604,6 +661,7 @@ const products = [
   {
     id: '29',
     name: 'Bateau en métal recyclé',
+    description: 'Bateau en tôle de récupération à la patine rouillée, avec sa cabine et un mât fait d\'outils.',
     category: 'decor',
     price: 40000,
     image: 'images/products/29C.webp',
@@ -614,6 +672,7 @@ const products = [
   {
     id: '31',
     name: 'Personnage au bâton en ferraille',
+    description: 'Petit personnage en pièces de ferraille soudées, appuyé sur un bâton, à la patine rouillée.',
     category: 'decor',
     price: 20000,
     image: 'images/products/31C.webp',
@@ -624,6 +683,7 @@ const products = [
   {
     id: '47',
     name: 'Pots de rangement en wax',
+    description: 'Lot de pots de rangement habillés de différents wax, en formes carrées et rondes, pour le bureau ou la salle de bain.',
     category: 'decor',
     price: 50000,
     image: 'images/products/47C.webp',
@@ -634,6 +694,7 @@ const products = [
   {
     id: '48',
     name: 'Boîte à mouchoirs en wax',
+    description: 'Boîte à mouchoirs rectangulaire recouverte de wax jaune et marron.',
     category: 'decor',
     price: 55000,
     image: 'images/products/48C.webp',
@@ -644,6 +705,7 @@ const products = [
   {
     id: '49',
     name: 'Boîte de rangement en tissu à compartiments',
+    description: 'Coffret de rangement en tissu rayé à six compartiments, avec un couvercle qui se rabat.',
     category: 'decor',
     price: 120000,
     image: 'images/products/49C.webp',
@@ -654,6 +716,7 @@ const products = [
   {
     id: '57',
     name: 'Bouquet de fleurs en écrous',
+    description: 'Bouquet de trois fleurs dont les pétales sont faits d\'écrous, avec des tiges et des feuilles en métal sur un socle rond.',
     category: 'decor',
     price: 15000,
     image: 'images/products/57C.webp',
@@ -664,6 +727,7 @@ const products = [
   {
     id: '58',
     name: 'Sculpture de personnage portant des clous',
+    description: 'Personnage en métal noir qui porte une botte de clous, debout sur un socle en demi-tube.',
     category: 'decor',
     price: 35000,
     image: 'images/products/58C.webp',
@@ -674,6 +738,7 @@ const products = [
   {
     id: '59',
     name: 'Main en clés plates',
+    description: 'Main en métal dont les doigts sont des clés plates soudées, sur une paume en tôle.',
     category: 'decor',
     price: 45000,
     image: 'images/products/59C.webp',
@@ -684,6 +749,7 @@ const products = [
   {
     id: '60',
     name: 'Main articulée en métal',
+    description: 'Main articulée en tubes de métal soudés, posée sur un socle rond.',
     category: 'decor',
     price: 20000,
     image: 'images/products/60C.webp',
@@ -694,6 +760,7 @@ const products = [
   {
     id: '61',
     name: 'Bougeoir mural main et chaînes en métal',
+    description: 'Bougeoir mural : une main en métal fixée au mur tient une bougie suspendue à deux chaînes.',
     category: 'decor',
     price: 18000,
     image: 'images/products/61C.webp',
@@ -704,6 +771,7 @@ const products = [
   {
     id: '62',
     name: 'Boîte ronde en tissu',
+    description: 'Boîte ronde en carton habillée de tissu, avec un couvercle à motifs géométriques et un intérieur rose.',
     category: 'decor',
     price: 22000,
     image: 'images/products/62C.webp',
@@ -714,6 +782,7 @@ const products = [
   {
     id: '65',
     name: 'Sculpture de personnage portant une pierre',
+    description: 'Personnage en métal accroupi qui porte une vraie pierre sur ses épaules, posé sur un socle en tôle.',
     category: 'decor',
     price: 28000,
     image: 'images/products/65C.webp',
@@ -724,6 +793,7 @@ const products = [
   {
     id: '66',
     name: 'Bougeoir personnage en métal',
+    description: 'Bougeoir en métal en forme de personnage stylisé qui tient une coupelle pour bougie chauffe-plat.',
     category: 'decor',
     price: 12000,
     image: 'images/products/66C.webp',
@@ -734,6 +804,7 @@ const products = [
   {
     id: '67',
     name: 'Rose en fer forgé sur fer à cheval',
+    description: 'Rose en fer forgé à longue tige et feuilles, plantée dans un fer à cheval qui sert de socle.',
     category: 'decor',
     price: 65000,
     image: 'images/products/67C.webp',
@@ -744,6 +815,7 @@ const products = [
   {
     id: '69',
     name: 'Sculpture de créature en métal',
+    description: 'Créature en métal soudé, faite de pièces mécaniques, avec une longue queue et une mâchoire ouverte.',
     category: 'decor',
     price: 70000,
     image: 'images/products/69C.webp',
@@ -754,6 +826,7 @@ const products = [
   {
     id: '70',
     name: 'Figurine de boxeur en métal',
+    description: 'Boxeur en garde fait de boulons et de vis soudés, sur un socle en tôle.',
     category: 'decor',
     price: 30000,
     image: 'images/products/70C.webp',
@@ -764,6 +837,7 @@ const products = [
   {
     id: '72',
     name: 'Araignée en métal (roulement et clous)',
+    description: 'Araignée en métal : le corps est un roulement à billes et un écrou, les pattes sont des clous forgés.',
     category: 'decor',
     price: 80000,
     image: 'images/products/72C.webp',

@@ -249,6 +249,8 @@ function initProductDrawer() {
   const handle = drawer.querySelector('.drawer-handle');
   const image = document.getElementById('drawerImage');
   let lastTrigger = null;
+  let selectedColor = null;
+  const defaultDesc = document.getElementById('drawerDesc')?.textContent.trim() || '';
 
   function fillChips(wrapperId, containerId, values) {
     const wrapper = document.getElementById(wrapperId);
@@ -258,6 +260,38 @@ function initProductDrawer() {
     container.innerHTML = hasValues
       ? values.map((v) => `<span class="drawer-chip">${escapeHtml(v)}</span>`).join('')
       : '';
+  }
+
+  // Couleurs : choix possible quand il y en a plusieurs ; la photo change
+  // seulement si une photo de cette couleur existe (product.colorImages).
+  function fillColors(product) {
+    const colors = product.colors;
+    if (!Array.isArray(colors) || colors.length < 2) {
+      fillChips('drawerColorsWrapper', 'drawerColors', colors);
+      return;
+    }
+    const wrapper = document.getElementById('drawerColorsWrapper');
+    const container = document.getElementById('drawerColors');
+    wrapper.hidden = false;
+    container.innerHTML = colors
+      .map((c, i) => `<button type="button" class="drawer-chip" aria-pressed="${i === 0}" data-color="${escapeHtml(c)}">${escapeHtml(c)}</button>`)
+      .join('');
+    container.querySelectorAll('button').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        container.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        selectedColor = btn.dataset.color;
+        const photo = product.colorImages && product.colorImages[selectedColor];
+        image.src = photo || productImageSources(product).large;
+        updateWhatsApp(product);
+      });
+    });
+    selectedColor = colors[0];
+  }
+
+  function updateWhatsApp(product) {
+    const colorLine = selectedColor ? `\n🎨 Couleur : ${selectedColor}` : '';
+    const message = `Bonjour, je souhaite commander ce produit :\n\n📦 Produit : ${product.name}${colorLine}\n💰 Prix : ${formatPrice(product.price)}\n\nPouvez-vous me donner plus d'informations ?`;
+    document.getElementById('drawerWhatsAppBtn').href = getWhatsAppLink(message);
   }
 
   function onKeydown(event) {
@@ -273,11 +307,12 @@ function initProductDrawer() {
     document.getElementById('drawerTitle').textContent = product.name;
     document.getElementById('drawerPrice').textContent = formatPrice(product.price);
     document.getElementById('drawerMaterials').textContent = product.materials.join(', ');
-    fillChips('drawerColorsWrapper', 'drawerColors', product.colors);
+    const desc = document.getElementById('drawerDesc');
+    if (desc) desc.textContent = product.description || defaultDesc;
+    selectedColor = null;
+    fillColors(product);
     fillChips('drawerSizesWrapper', 'drawerSizes', product.sizes);
-
-    const message = `Bonjour, je souhaite commander ce produit :\n\n📦 Produit : ${product.name}\n💰 Prix : ${formatPrice(product.price)}\n\nPouvez-vous me donner plus d'informations ?`;
-    document.getElementById('drawerWhatsAppBtn').href = getWhatsAppLink(message);
+    updateWhatsApp(product);
 
     content.scrollTop = 0;
     drawer.style.transform = '';
