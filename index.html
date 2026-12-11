@@ -34,7 +34,7 @@
     <link rel="apple-touch-icon" href="images/brand/logo-deco-group-192.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=Roboto:wght@400;500;700&amp;family=Kalam:wght@700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <script>(function(){try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');}catch(e){}})();</script>
     <script type="application/ld+json">
@@ -112,68 +112,61 @@
 
     <main id="main">
         <section class="hero" aria-labelledby="hero-title">
-            <div class="container hero-inner">
-                <div class="hero-content">
-                    <h1 id="hero-title" class="hero-title fade-in-up">
-                        L'upcycling <span>créatif</span><br>
-                        au service du <span>futur</span>.
-                    </h1>
-                    <p class="hero-subtitle fade-in-up delay-1">
-                        Transformons les déchets en objets de valeur esthétique, économique et symbolique. Découvrez un mobilier et une mode responsables, façonnés à Dakar.
-                    </p>
-                    <div class="hero-cta fade-in-up delay-2">
-                        <a href="boutique.html" class="btn btn-primary btn-large">
-                            Visiter la Boutique
-                            <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                        </a>
-                        <a href="contact.html?type=collecte" class="btn btn-outline-light btn-large">Proposer des déchets</a>
-                    </div>
-                </div>
-                <div class="hero-media fade-in-up delay-1">
-                    <img src="images/products/36B.webp" srcset="images/products/36B-600.webp 438w, images/products/36B.webp 864w" sizes="(min-width: 1024px) 40vw, 92vw" width="864" height="1184" alt="Deux fauteuils en pneus dorés et table basse" fetchpriority="high" decoding="async">
+            <div class="hero-bg" aria-hidden="true">
+                <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1920&amp;q=80" width="1920" height="1280" alt="" fetchpriority="high" decoding="async">
+                <span class="hero-overlay"></span>
+            </div>
+            <div class="container hero-content">
+                <h1 id="hero-title" class="hero-title fade-in-up">
+                    L'upcycling <span>créatif</span><br>
+                    au service du <span>futur</span>.
+                </h1>
+                <p class="hero-subtitle fade-in-up delay-1">
+                    Transformons les déchets en objets de valeur esthétique, économique et symbolique. Découvrez un mobilier et une mode responsables, façonnés à Dakar.
+                </p>
+                <div class="hero-cta fade-in-up delay-2">
+                    <a href="boutique.html" class="btn btn-primary btn-large">
+                        Visiter la Boutique
+                        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="contact.html?type=collecte" class="btn btn-glass btn-large">Proposer des déchets</a>
                 </div>
             </div>
         </section>
 
-        <section class="section section-white" aria-label="Catégories">
-            <div class="container">
-                <div class="category-grid">
-                    <a href="boutique.html?category=mobilier" class="category-card">
-                        <span class="category-media">
-                            <img src="images/products/20B-600.webp" srcset="images/products/20B-600.webp 600w, images/products/20B.webp 1200w" sizes="(min-width: 640px) 30vw, 96px" width="600" height="343" alt="" loading="lazy" decoding="async">
-                        </span>
-                        <span class="category-body">
-                            <span class="category-title">Mobilier</span>
-                            <span class="category-link">Découvrir <svg class="icon icon-sm" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-                        </span>
-                    </a>
-                    <a href="boutique.html?category=mode" class="category-card">
-                        <span class="category-media">
-                            <img src="images/products/55A-600.webp" srcset="images/products/55A-600.webp 497w, images/products/55A.webp 928w" sizes="(min-width: 640px) 30vw, 96px" width="497" height="600" alt="" loading="lazy" decoding="async">
-                        </span>
-                        <span class="category-body">
-                            <span class="category-title">Mode</span>
-                            <span class="category-link">Découvrir <svg class="icon icon-sm" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-                        </span>
-                    </a>
-                    <a href="boutique.html?category=decor" class="category-card">
-                        <span class="category-media">
-                            <img src="images/products/57C-600.webp" srcset="images/products/57C-600.webp 467w, images/products/57C.webp 896w" sizes="(min-width: 640px) 30vw, 96px" width="467" height="600" alt="" loading="lazy" decoding="async">
-                        </span>
-                        <span class="category-body">
-                            <span class="category-title">Art & Décor</span>
-                            <span class="category-link">Découvrir <svg class="icon icon-sm" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
-                        </span>
-                    </a>
-                </div>
-            </div>
-        </section>
+        <div class="container category-overlap">
+            <nav class="category-grid" aria-label="Catégories">
+                <a href="boutique.html?category=mobilier" class="category-card">
+                    <img class="category-bg" src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&amp;q=80" width="800" height="533" alt="" loading="lazy" decoding="async">
+                    <span class="category-overlay" aria-hidden="true"></span>
+                    <span class="category-body">
+                        <span class="category-title">Mobilier</span>
+                        <span class="category-link">Découvrir <svg class="icon icon-sm" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                    </span>
+                </a>
+                <a href="boutique.html?category=mode" class="category-card">
+                    <img class="category-bg" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&amp;q=80" width="800" height="533" alt="" loading="lazy" decoding="async">
+                    <span class="category-overlay" aria-hidden="true"></span>
+                    <span class="category-body">
+                        <span class="category-title">Mode</span>
+                        <span class="category-link">Découvrir <svg class="icon icon-sm" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                    </span>
+                </a>
+                <a href="boutique.html?category=decor" class="category-card">
+                    <img class="category-bg" src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=800&amp;q=80" width="800" height="533" alt="" loading="lazy" decoding="async">
+                    <span class="category-overlay" aria-hidden="true"></span>
+                    <span class="category-body">
+                        <span class="category-title">Art &amp; Décor</span>
+                        <span class="category-link">Découvrir <svg class="icon icon-sm" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                    </span>
+                </a>
+            </nav>
+        </div>
 
         <section class="section section-cream" id="mission">
             <div class="container">
                 <div class="vision-layout">
                     <div class="vision-content">
-                        <span class="eyebrow">Notre Engagement</span>
                         <h2 class="vision-title">Notre Vision</h2>
                         <p class="vision-text">Nous croyons qu’un autre modèle de création est possible : respectueux de l’environnement, valorisant le savoir-faire local et créant de la valeur partagée. Notre ambition : devenir une référence de l’upcycling créatif en Afrique de l’Ouest.</p>
                     </div>
@@ -202,7 +195,6 @@
                         <img src="images/brand/mamadou-lamine-diong.webp" width="609" height="1000" alt="M. DIONG Mamadou Lamine dans l'atelier MOMEL by DECO GROUP" loading="lazy" decoding="async">
                     </div>
                     <div class="founder-content">
-                        <span class="eyebrow">Le Visionnaire</span>
                         <h2 class="founder-name">Monsieur DIONG Mamadou Lamine</h2>
                         <p class="founder-role">Fondateur & CEO – DECO GROUP</p>
 
@@ -226,7 +218,6 @@
         <section class="section section-cream" id="produits">
             <div class="container">
                 <div class="section-header">
-                    <span class="eyebrow">Collection</span>
                     <h2 class="section-title">Nos Créations</h2>
                     <p class="section-subtitle">Découvrez nos pièces uniques, chacune racontant une histoire de transformation matérielle et culturelle.</p>
                 </div>
@@ -244,7 +235,6 @@
                 <div class="recycle-hero-card">
                     <svg class="icon icon-xl recycle-icon" width="64" height="64" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
                     <div class="recycle-content">
-                        <span class="eyebrow recycle-eyebrow">Économie Circulaire</span>
                         <h2 class="recycle-title">Ensemble, recyclons !</h2>
                         <p class="recycle-text">
                             Donnez une seconde vie à vos déchets. Contactez-nous via WhatsApp pour organiser une collecte ou déposez vos objets usagés dans nos locaux à Dakar.
