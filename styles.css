@@ -493,11 +493,19 @@ ul[role="list"] {
   left: 0;
   right: 0;
   z-index: var(--z-header);
+  border-bottom: 1px solid var(--border);
+  transition: box-shadow var(--dur-2) var(--ease-out);
+}
+
+/* Flou sur un pseudo-élément : un backdrop-filter sur .header enfermerait le menu mobile (position fixed) dans la hauteur de l'en-tête. */
+.header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
   background: var(--header-bg);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
   backdrop-filter: saturate(180%) blur(20px);
-  border-bottom: 1px solid var(--border);
-  transition: box-shadow var(--dur-2) var(--ease-out);
 }
 
 .header.scrolled {
@@ -649,6 +657,12 @@ ul[role="list"] {
   margin-bottom: var(--space-5);
 }
 
+.mobile-menu-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--heading);
+}
+
 .mobile-menu-close {
   margin-right: calc(var(--space-3) * -1);
 }
@@ -770,7 +784,7 @@ ul[role="list"] {
   }
 }
 
-/* Catégories (accueil) : cadres photo qui chevauchent le bas du hero */
+/* Catégories (accueil) : visuels du Drive (titre déjà dans l'image) qui chevauchent le bas du hero */
 .category-overlap {
   position: relative;
   z-index: 2;
@@ -786,7 +800,7 @@ ul[role="list"] {
 .category-card {
   position: relative;
   display: block;
-  height: 15.625rem;
+  aspect-ratio: 3 / 2;
   border-radius: 1.25rem;
   overflow: hidden;
   background: var(--charcoal);
@@ -803,23 +817,11 @@ ul[role="list"] {
   transition: transform var(--dur-4) var(--ease-out);
 }
 
-.category-overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.1) 100%);
-  transition: background var(--dur-3) var(--ease-out);
-}
-
 .category-body {
   position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  right: var(--space-4);
+  bottom: var(--space-4);
   z-index: 2;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-  padding: var(--space-5);
 }
 
 .category-title {
@@ -833,9 +835,13 @@ ul[role="list"] {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: var(--shadow-sm);
   font-size: var(--fs-sm);
-  font-weight: 500;
-  color: var(--gold);
+  font-weight: 600;
+  color: var(--charcoal);
 }
 
 /* Photos produits détourées sur fond blanc : le multiply fond le blanc dans la tuile crème. */
@@ -2243,10 +2249,6 @@ button.drawer-chip:focus-visible {
     transform: scale(1.05);
   }
 
-  .category-card:hover .category-overlay {
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.3) 100%);
-  }
-
   .product-card:hover,
   .blog-card:hover {
     transform: translateY(-4px);
@@ -2451,8 +2453,13 @@ button.drawer-chip:focus-visible {
   .nav-desktop {
     display: flex;
     align-items: center;
-    gap: var(--space-6);
-    margin-right: var(--space-5);
+    gap: var(--space-4);
+    margin-right: var(--space-4);
+  }
+
+  .nav-link {
+    font-size: var(--fs-sm);
+    white-space: nowrap;
   }
 
   .nav-actions {

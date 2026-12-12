@@ -207,6 +207,12 @@ function initProductsFilter() {
     const list = category === 'all' ? getProducts() : getProducts().filter((p) => p.category === category);
     grid.innerHTML = list.map((product) => productCardHtml(product, sizes)).join('');
     filters.forEach((f) => f.setAttribute('aria-pressed', String(f.dataset.category === category)));
+    // Menu : la catégorie affichée est soulignée, sinon « Boutique »
+    const target = category === 'all' ? 'boutique.html' : `boutique.html?category=${category}`;
+    document.querySelectorAll('.nav-desktop .nav-link').forEach((link) => {
+      if (link.getAttribute('href') === target) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
   }
 
   filters.forEach((filter) => {
